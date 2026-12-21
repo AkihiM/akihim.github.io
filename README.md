@@ -33,9 +33,9 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ### Number theory
 
+- [A lower bound of 2.92 in the cubic case of Wirsing's problem](https://doi.org/10.5281/zenodo.25500869) · [PDF](https://zenodo.org/records/25500869/files/Huang_2026_Cubic_Wirsing_v2.pdf) · [ZIP](https://zenodo.org/records/25500869/files/Huang_2026_Cubic_Wirsing_verification.zip?download=1) · [Lean](https://zenodo.org/records/25500869/files/Huang_2026_Cubic_Wirsing_lean_v2.zip?download=1) · [GitHub](https://github.com/AkihiM/cubic-wirsing-lean)
 - [Real numbers with prescribed Mahler exponents in every degree](https://doi.org/10.5281/zenodo.25494631) · [PDF](https://zenodo.org/records/25494631/files/Huang_2026_prescribed_Mahler_exponents_v2.pdf) · [ZIP](https://zenodo.org/records/25494631/files/Huang_2026_prescribed_Mahler_exponents_lean_v2.zip?download=1) · [Lean](https://zenodo.org/records/25494631/files/Huang_2026_prescribed_Mahler_exponents_lean_v2.zip?download=1) · [GitHub](https://github.com/AkihiM/mahler-exponents-lean)
 - [Wirsing's conjecture for lacunary series and reciprocal sums along quadratic orbits](https://doi.org/10.5281/zenodo.25451734) · [PDF](https://zenodo.org/records/25451734/files/Huang_2026_Lacunary_Wirsing.pdf) · [ZIP](https://zenodo.org/records/25451734/files/Huang_2026_Lacunary_Wirsing_verification.zip?download=1)
-- [A lower bound of 2.92 in the cubic case of Wirsing's problem](https://doi.org/10.5281/zenodo.25429428) · [PDF](https://zenodo.org/records/25429428/files/Huang_2026_Cubic_Wirsing.pdf) · [ZIP](https://zenodo.org/records/25429428/files/Huang_2026_Cubic_Wirsing_verification.zip?download=1)
 
 ### Combinatorics
 
