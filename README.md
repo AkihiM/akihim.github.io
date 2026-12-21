@@ -9,7 +9,7 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 ## Selected work
 
 - **[Bell inequalities and self-testing](https://doi.org/10.5281/zenodo.25112890)** — Exact quantum values and self-testing for the chained Bell inequalities with any number of settings and outcomes, proving the measurement optimality conjectured by Tavakoli, Zohren and Pawłowski.
-- **[Prescribing Mahler exponents](https://doi.org/10.5281/zenodo.25429118)** — Every admissible sequence of Mahler exponents is realized by a single real number, answering Bugeaud’s Main Problem in its one-sequence form.
+- **[Prescribing Mahler exponents](https://doi.org/10.5281/zenodo.25494631)** — Every admissible sequence of Mahler exponents is realized by a single real number, answering Bugeaud’s Main Problem in its one-sequence form. The main results are formally verified in Lean 4.
 - **[Pebbling on powers of the five-cycle](https://doi.org/10.5281/zenodo.25489152)** — The nth Cartesian power of the five-cycle has pebbling number 5ⁿ in every dimension, answering a question of Chung. The main results are formally verified in Lean 4.
 
 ## Preprints by subject
@@ -33,9 +33,9 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ### Number theory
 
+- [Real numbers with prescribed Mahler exponents in every degree](https://doi.org/10.5281/zenodo.25494631) · [PDF](https://zenodo.org/records/25494631/files/Huang_2026_prescribed_Mahler_exponents_v2.pdf) · [ZIP](https://zenodo.org/records/25494631/files/Huang_2026_prescribed_Mahler_exponents_lean_v2.zip?download=1) · [Lean](https://zenodo.org/records/25494631/files/Huang_2026_prescribed_Mahler_exponents_lean_v2.zip?download=1) · [GitHub](https://github.com/AkihiM/mahler-exponents-lean)
 - [Wirsing's conjecture for lacunary series and reciprocal sums along quadratic orbits](https://doi.org/10.5281/zenodo.25451734) · [PDF](https://zenodo.org/records/25451734/files/Huang_2026_Lacunary_Wirsing.pdf) · [ZIP](https://zenodo.org/records/25451734/files/Huang_2026_Lacunary_Wirsing_verification.zip?download=1)
 - [A lower bound of 2.92 in the cubic case of Wirsing's problem](https://doi.org/10.5281/zenodo.25429428) · [PDF](https://zenodo.org/records/25429428/files/Huang_2026_Cubic_Wirsing.pdf) · [ZIP](https://zenodo.org/records/25429428/files/Huang_2026_Cubic_Wirsing_verification.zip?download=1)
-- [Real numbers with prescribed Mahler exponents in every degree](https://doi.org/10.5281/zenodo.25429118) · [PDF](https://zenodo.org/records/25429118/files/Huang_2026_prescribed_Mahler_exponents.pdf)
 
 ### Combinatorics
 
