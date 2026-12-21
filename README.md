@@ -8,7 +8,7 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ## Selected work
 
-- **[Bell inequalities and self-testing](https://doi.org/10.5281/zenodo.25112890)** — Exact quantum values and self-testing for the chained Bell inequalities with any number of settings and outcomes, proving the measurement optimality conjectured by Tavakoli, Zohren and Pawłowski.
+- **[Bell inequalities and self-testing](https://doi.org/10.5281/zenodo.25504273)** — Exact quantum values and self-testing for the chained Bell inequalities with any number of settings and outcomes, proving the measurement optimality conjectured by Tavakoli, Zohren and Pawłowski. The main results are formally verified in Lean 4.
 - **[Prescribing Mahler exponents](https://doi.org/10.5281/zenodo.25494631)** — Every admissible sequence of Mahler exponents is realized by a single real number, answering Bugeaud’s Main Problem in its one-sequence form. The main results are formally verified in Lean 4.
 - **[Pebbling on powers of the five-cycle](https://doi.org/10.5281/zenodo.25489152)** — The nth Cartesian power of the five-cycle has pebbling number 5ⁿ in every dimension, answering a question of Chung. The main results are formally verified in Lean 4.
 
@@ -16,12 +16,12 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ### Quantum information
 
+- [Tsirelson bounds and self-testing for the CGLMP and Barrett–Kent–Pironio inequalities](https://doi.org/10.5281/zenodo.25504273) · [PDF](https://zenodo.org/records/25504273/files/Huang_2026_CGLMP_chained_Tsirelson_v2.pdf) · [ZIP](https://zenodo.org/records/25504273/files/Huang_2026_CGLMP_chained_Tsirelson_lean_v2.zip?download=1) · [Lean](https://zenodo.org/records/25504273/files/Huang_2026_CGLMP_chained_Tsirelson_lean_v2.zip?download=1) · [GitHub](https://github.com/AkihiM/chained-bell-lean)
 - [Perfect nonlocal games with vanishing maximally entangled value and a rank-three separation](https://doi.org/10.5281/zenodo.25459717) · [PDF](https://zenodo.org/records/25459717/files/Huang_2026_perfect_games_and_maximal_entanglement.pdf)
 - [Linear bounds on the local content of bipartite pure states near full nonlocality](https://doi.org/10.5281/zenodo.25459731) · [PDF](https://zenodo.org/records/25459731/files/Huang_2026_linear_bounds_on_local_content.pdf)
 - [The exact steering threshold of isotropic states in sufficiently large dimension](https://doi.org/10.5281/zenodo.25162834) · [PDF](https://zenodo.org/records/25162834/files/Huang_2026_isotropic_steering_threshold.pdf)
 - [Optimal measurements and rigidity for chained Bell inequalities on maximally entangled states](https://doi.org/10.5281/zenodo.25154876) · [PDF](https://zenodo.org/records/25154876/files/Huang_2026_BKP_maximally_entangled_v2.pdf)
 - [Exact asymptotics and the Schmidt profile of optimal chained Bell strategies](https://doi.org/10.5281/zenodo.25120876) · [PDF](https://zenodo.org/records/25120876/files/Huang_2026_BKP_Schmidt_asymptotics.pdf) · [ZIP](https://zenodo.org/records/25120876/files/Huang_2026_BKP_Schmidt_asymptotics_verification.zip?download=1)
-- [Tsirelson bounds and self-testing for the CGLMP and Barrett–Kent–Pironio inequalities](https://doi.org/10.5281/zenodo.25112890) · [PDF](https://zenodo.org/records/25112890/files/Huang_2026_CGLMP_chained_Tsirelson.pdf) · [ZIP](https://zenodo.org/records/25112890/files/Huang_2026_CGLMP_chained_Tsirelson_verification.zip?download=1)
 - [The Tsirelson bound for the CGLMP inequality with any number of outcomes](https://doi.org/10.5281/zenodo.25109199) · [PDF](https://zenodo.org/records/25109199/files/Huang_2026_CGLMP_Tsirelson_bound.pdf) · [ZIP](https://zenodo.org/records/25109199/files/Huang_2026_CGLMP_Tsirelson_bound_verification.zip?download=1)
 - [The CHSH threshold for local singlet extraction lies between 2.072561 and 2.072825](https://doi.org/10.5281/zenodo.24762153) · [PDF](https://zenodo.org/records/24762153/files/Huang_2026_CHSH_local_singlet_extraction.pdf) · [ZIP](https://zenodo.org/records/24762153/files/Huang_2026_CHSH_local_singlet_extraction_verification.zip?download=1)
 - [Fourier measurements are optimal to leading order for the CGLMP Tsirelson bound with many outcomes](https://doi.org/10.5281/zenodo.24757541) · [PDF](https://zenodo.org/records/24757541/files/CGLMP_leading_asymptotics.pdf) · [ZIP](https://zenodo.org/records/24757541/files/CGLMP_leading_asymptotics_release.zip?download=1)
