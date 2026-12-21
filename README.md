@@ -4,13 +4,13 @@ Independent researcher in mathematics · [Website](https://akihim.github.io/) ·
 
 I study quantum information, number theory, combinatorics and harmonic analysis. This repository hosts the [searchable index](https://akihim.github.io/#papers) of my mathematical preprints. The papers and supporting files are archived on Zenodo.
 
-These preprints have not undergone external peer review. I use AI tools in proof discovery, computation, drafting and checking. Each paper describes the work in more detail. For a paper with a supporting archive, see its enclosed README for what the checks cover.
+These preprints have not been peer reviewed. I use AI tools in proof discovery, computation, drafting and checking, as described in each paper. Supporting archives contain a README explaining how to run the checks.
 
 ## Selected work
 
-- **[Bell inequalities and self-testing](https://doi.org/10.5281/zenodo.25112890)** — Which quantum measurements maximize a chained Bell violation? Fourier measurements attain the optimum for every number of settings and outcomes.
-- **[Prescribing Mahler exponents](https://doi.org/10.5281/zenodo.25429118)** — How well can a single real number be approximated by integer polynomials of each degree? A construction realizes every admissible sequence of exponents.
-- **[Pebbling on powers of the five-cycle](https://doi.org/10.5281/zenodo.24853887)** — How many pebbles guarantee that one can reach any chosen vertex? For every Cartesian power of the five-cycle, the answer is exactly the number of vertices.
+- **[Bell inequalities and self-testing](https://doi.org/10.5281/zenodo.25112890)** — Exact quantum values and self-testing for the chained Bell inequalities with any number of settings and outcomes, proving the measurement optimality conjectured by Tavakoli, Zohren and Pawłowski.
+- **[Prescribing Mahler exponents](https://doi.org/10.5281/zenodo.25429118)** — Every admissible sequence of Mahler exponents is realized by a single real number, answering Bugeaud’s Main Problem in its one-sequence form.
+- **[Pebbling on powers of the five-cycle](https://doi.org/10.5281/zenodo.24853887)** — The nth Cartesian power of the five-cycle has pebbling number 5ⁿ in every dimension, answering a question of Chung.
 
 ## Preprints by subject
 
