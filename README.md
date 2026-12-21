@@ -10,7 +10,7 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 - **[Bell inequalities and self-testing](https://doi.org/10.5281/zenodo.25112890)** — Exact quantum values and self-testing for the chained Bell inequalities with any number of settings and outcomes, proving the measurement optimality conjectured by Tavakoli, Zohren and Pawłowski.
 - **[Prescribing Mahler exponents](https://doi.org/10.5281/zenodo.25429118)** — Every admissible sequence of Mahler exponents is realized by a single real number, answering Bugeaud’s Main Problem in its one-sequence form.
-- **[Pebbling on powers of the five-cycle](https://doi.org/10.5281/zenodo.24853887)** — The nth Cartesian power of the five-cycle has pebbling number 5ⁿ in every dimension, answering a question of Chung.
+- **[Pebbling on powers of the five-cycle](https://doi.org/10.5281/zenodo.25489152)** — The nth Cartesian power of the five-cycle has pebbling number 5ⁿ in every dimension, answering a question of Chung. The main results are formally verified in Lean 4.
 
 ## Preprints by subject
 
@@ -39,10 +39,10 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ### Combinatorics
 
+- [The pebbling number of the Cartesian powers of the 5-cycle](https://doi.org/10.5281/zenodo.25489152) · [PDF](https://zenodo.org/records/25489152/files/Huang_2026_C5_powers_all_dimensions_v2.pdf) · [ZIP](https://zenodo.org/records/25489152/files/Huang_2026_C5_powers_all_dimensions_verification.zip?download=1) · [Lean](https://zenodo.org/records/25489152/files/Huang_2026_C5_powers_all_dimensions_lean_v2.zip?download=1)
 - [When does the balanced biclique minimize the internal energy of the antiferromagnetic Potts model?](https://doi.org/10.5281/zenodo.25460517) · [PDF](https://zenodo.org/records/25460517/files/Huang_2026_Potts_internal_energy.pdf) · [ZIP](https://zenodo.org/records/25460517/files/Huang_2026_Potts_internal_energy_verification.zip?download=1)
 - [Bipartite double covers and fixed targets in extremal graph homomorphism counts](https://doi.org/10.5281/zenodo.25460519) · [PDF](https://zenodo.org/records/25460519/files/Huang_2026_double_covers_fixed_targets.pdf)
 - [A reverse Sidorenko inequality for the antiferromagnetic Potts model with local fields](https://doi.org/10.5281/zenodo.25163210) · [PDF](https://zenodo.org/records/25163210/files/Huang_2026_Potts_local_fields.pdf)
-- [The pebbling number of the Cartesian powers of the 5-cycle](https://doi.org/10.5281/zenodo.24853887) · [PDF](https://zenodo.org/records/24853887/files/Huang_2026_C5_powers_all_dimensions.pdf) · [ZIP](https://zenodo.org/records/24853887/files/Huang_2026_C5_powers_all_dimensions_verification.zip?download=1)
 - [The pebbling number of the Cartesian powers of the 5-cycle in all dimensions at least 7000](https://doi.org/10.5281/zenodo.24851607) · [PDF](https://zenodo.org/records/24851607/files/Huang_2026_C5_powers_pebbling.pdf) · [ZIP](https://zenodo.org/records/24851607/files/Huang_2026_C5_powers_pebbling_verification.zip?download=1)
 
 ### Harmonic analysis
