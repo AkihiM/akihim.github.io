@@ -4,7 +4,7 @@ Independent researcher in mathematics · [Website](https://akihim.github.io/) ·
 
 I study quantum information, number theory, combinatorics and harmonic analysis. This repository hosts the [searchable index](https://akihim.github.io/#papers) of my mathematical preprints. The papers and supporting files are archived on Zenodo.
 
-These preprints have not been peer reviewed. I use AI tools in proof discovery, computation, drafting and checking, as described in each paper. Supporting archives contain a README explaining how to run the checks.
+These preprints have not been peer reviewed. I use AI tools in proof discovery, computation, drafting and checking, as described in each paper. Supporting archives contain a README explaining how to run the checks. Entries with a Lean link include a Lean 4 formalization of the main results, and each paper states which results are covered.
 
 ## Selected work
 
@@ -39,9 +39,9 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ### Combinatorics
 
+- [Bipartite double covers and fixed targets in extremal graph homomorphism counts](https://doi.org/10.5281/zenodo.25517675) · [PDF](https://zenodo.org/records/25517675/files/Huang_2026_double_covers_fixed_targets_v2.pdf) · [ZIP](https://zenodo.org/records/25517675/files/Huang_2026_double_covers_fixed_targets_lean_v2.zip?download=1) · [Lean](https://zenodo.org/records/25517675/files/Huang_2026_double_covers_fixed_targets_lean_v2.zip?download=1) · [GitHub](https://github.com/AkihiM/double-covers-lean)
 - [The pebbling number of the Cartesian powers of the 5-cycle](https://doi.org/10.5281/zenodo.25489152) · [PDF](https://zenodo.org/records/25489152/files/Huang_2026_C5_powers_all_dimensions_v2.pdf) · [ZIP](https://zenodo.org/records/25489152/files/Huang_2026_C5_powers_all_dimensions_verification.zip?download=1) · [Lean](https://zenodo.org/records/25489152/files/Huang_2026_C5_powers_all_dimensions_lean_v2.zip?download=1) · [GitHub](https://github.com/AkihiM/c5-pebbling-lean)
 - [When does the balanced biclique minimize the internal energy of the antiferromagnetic Potts model?](https://doi.org/10.5281/zenodo.25460517) · [PDF](https://zenodo.org/records/25460517/files/Huang_2026_Potts_internal_energy.pdf) · [ZIP](https://zenodo.org/records/25460517/files/Huang_2026_Potts_internal_energy_verification.zip?download=1)
-- [Bipartite double covers and fixed targets in extremal graph homomorphism counts](https://doi.org/10.5281/zenodo.25460519) · [PDF](https://zenodo.org/records/25460519/files/Huang_2026_double_covers_fixed_targets.pdf)
 - [A reverse Sidorenko inequality for the antiferromagnetic Potts model with local fields](https://doi.org/10.5281/zenodo.25163210) · [PDF](https://zenodo.org/records/25163210/files/Huang_2026_Potts_local_fields.pdf)
 - [The pebbling number of the Cartesian powers of the 5-cycle in all dimensions at least 7000](https://doi.org/10.5281/zenodo.24851607) · [PDF](https://zenodo.org/records/24851607/files/Huang_2026_C5_powers_pebbling.pdf) · [ZIP](https://zenodo.org/records/24851607/files/Huang_2026_C5_powers_pebbling_verification.zip?download=1)
 
