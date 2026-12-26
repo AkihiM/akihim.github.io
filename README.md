@@ -2,7 +2,7 @@
 
 Independent researcher in mathematics · [Website](https://akihim.github.io/) · [ORCID](https://orcid.org/0009-0007-0498-0869) · [BibTeX](papers.bib)
 
-I study quantum information, number theory, combinatorics and harmonic analysis. This repository hosts the [searchable index](https://akihim.github.io/#papers) of my mathematical preprints. The papers and supporting files are archived on Zenodo.
+I study quantum information, number theory, combinatorics, harmonic analysis and the calculus of variations. This repository hosts the [searchable index](https://akihim.github.io/#papers) of my mathematical preprints. The papers and supporting files are archived on Zenodo.
 
 These preprints have not been peer reviewed. I use AI tools in proof discovery, computation, drafting and checking, as described in each paper. Supporting archives contain a README explaining how to run the checks. Entries with a Lean link include a Lean 4 formalization of the main results, and each paper states which results are covered.
 
@@ -50,6 +50,10 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 - [Variation bounds for the one-dimensional centred Hardy–Littlewood maximal function](https://doi.org/10.5281/zenodo.25483140) · [PDF](https://zenodo.org/records/25483140/files/Huang_2026_Centred_maximal_variation.pdf)
 - [A sharp threshold for linear correlation of matrix-valued functions on finite groups](https://doi.org/10.5281/zenodo.25162955) · [PDF](https://zenodo.org/records/25162955/files/Huang_2026_matrix_uniformity_and_linear_correlation.pdf)
+
+### Calculus of variations
+
+- [Truncating negative components of planar polyconvex functions](https://doi.org/10.5281/zenodo.25660190) · [PDF](https://zenodo.org/records/25660190/files/Huang_2026_Truncating_negative_components.pdf)
 
 ## Feedback
 
