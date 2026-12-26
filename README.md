@@ -53,6 +53,7 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ### Calculus of variations
 
+- [Gradient Young measures on the rank-one cone and the planar four-point problem](https://doi.org/10.5281/zenodo.25661536) · [PDF](https://zenodo.org/records/25661536/files/Huang_2026_Rank_one_cone_and_four_points.pdf)
 - [Truncating negative components of planar polyconvex functions](https://doi.org/10.5281/zenodo.25660190) · [PDF](https://zenodo.org/records/25660190/files/Huang_2026_Truncating_negative_components.pdf)
 
 ## Feedback
