@@ -54,6 +54,7 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ### Calculus of variations
 
+- [Two quadratic wells on planar matrices and second moments in two-phase mixtures](https://doi.org/10.5281/zenodo.25694214) · [PDF](https://zenodo.org/records/25694214/files/Huang_2026_Two_quadratic_wells_on_planar_matrices.pdf)
 - [The symmetric quasiconvex hull of three wells in linear elasticity](https://doi.org/10.5281/zenodo.25693111) · [PDF](https://zenodo.org/records/25693111/files/Huang_2026_Three_wells_in_linear_elasticity_v2.pdf)
 - [Gradient Young measures on the rank-one cone and the planar four-point problem](https://doi.org/10.5281/zenodo.25661536) · [PDF](https://zenodo.org/records/25661536/files/Huang_2026_Rank_one_cone_and_four_points.pdf)
 - [Truncating negative components of planar polyconvex functions](https://doi.org/10.5281/zenodo.25660190) · [PDF](https://zenodo.org/records/25660190/files/Huang_2026_Truncating_negative_components.pdf)
