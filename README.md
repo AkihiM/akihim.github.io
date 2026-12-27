@@ -48,6 +48,7 @@ These preprints have not been peer reviewed. I use AI tools in proof discovery, 
 
 ### Harmonic analysis
 
+- [Sharp truncation and weak-type bounds for the Beurling–Ahlfors transform and Hodge reflections](https://doi.org/10.5281/zenodo.25693056) · [PDF](https://zenodo.org/records/25693056/files/Huang_2026_Sharp_truncation_and_weak_type_bounds.pdf)
 - [Variation bounds for the one-dimensional centred Hardy–Littlewood maximal function](https://doi.org/10.5281/zenodo.25483140) · [PDF](https://zenodo.org/records/25483140/files/Huang_2026_Centred_maximal_variation.pdf)
 - [A sharp threshold for linear correlation of matrix-valued functions on finite groups](https://doi.org/10.5281/zenodo.25162955) · [PDF](https://zenodo.org/records/25162955/files/Huang_2026_matrix_uniformity_and_linear_correlation.pdf)
 
